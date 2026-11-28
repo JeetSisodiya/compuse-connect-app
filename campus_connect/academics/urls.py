@@ -1,0 +1,43 @@
+from django.urls import path
+
+from .views import (
+    CourseListView,
+    CourseDetailView,
+    FacultyRosterView,
+    FacultySubjectsView,
+    SemesterListView,
+    SubjectListView,
+    SubjectDetailView,
+    AllFacultyListView,
+    AdminFacultyDetailView,
+    DepartmentListView,
+    DepartmentDetailView,
+    AdminStudentListView,
+    AdminStudentDetailView,
+    MaterialUploadView,
+    MaterialListView,
+    StudentSubjectsView,
+    FacultyMaterialListView,
+    MaterialDetailView,
+)
+
+urlpatterns = [
+    path("courses/", CourseListView.as_view()),
+    path("courses/<int:pk>/", CourseDetailView.as_view()),
+    path("semesters/", SemesterListView.as_view()),
+    path("departments/", DepartmentListView.as_view()),
+    path("departments/<int:pk>/", DepartmentDetailView.as_view()),
+    path("subjects/", SubjectListView.as_view()),
+    path("subjects/<int:pk>/", SubjectDetailView.as_view()),
+    path("all-faculty/", AllFacultyListView.as_view()),
+    path("faculty/<int:pk>/", AdminFacultyDetailView.as_view()),
+    path("faculty/subjects/", FacultySubjectsView.as_view()),
+    path("faculty/roster/", FacultyRosterView.as_view()),
+    path("students/", AdminStudentListView.as_view()),
+    path("students/<int:pk>/", AdminStudentDetailView.as_view()),
+    path("materials/upload/", MaterialUploadView.as_view()),
+    path("materials/list/", MaterialListView.as_view()),
+    path("materials/<int:pk>/", MaterialDetailView.as_view()),
+    path("student/subjects/", StudentSubjectsView.as_view()),
+    path("faculty/materials/list/", FacultyMaterialListView.as_view()),
+]

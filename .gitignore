@@ -1,0 +1,59 @@
+# Python / Django
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+ENV/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+
+# Django local database, media & staticfiles
+db.sqlite3
+db.sqlite3-journal
+campus_connect/db.sqlite3
+campus_connect/media/
+campus_connect/staticfiles/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Node / Expo / React Native
+node_modules/
+.expo/
+web-build/
+campus-connect-app/dist/
+campus-connect-app/web-build/
+campus-connect-app/expo-env.d.ts
+*.tsbuildinfo
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+.metro-health-check*
+
+# Native build artifacts & signing keys
+.kotlin/
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.pem
+campus-connect-app/ios/
+campus-connect-app/android/
+
+# IDE & OS
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
